@@ -1,15 +1,11 @@
 ---
 name: tir-tests
 description: >
-  Gera scripts de teste automatizado TIR (TOTVS Interface Robot) para rotinas
-  Protheus WebApp usando Python/unittest. Use esta skill SEMPRE que o usuario
-  pedir para criar testes automatizados, testes TIR, testes de interface,
-  testes de regressao, testes e2e, ou testar rotinas Protheus via browser.
-  Tambem ativar quando o usuario mencionar "criar teste TIR", "teste automatizado",
-  "testar rotina com TIR", "automated test", "test with TIR", "gerar TESTCASE.py",
-  ou qualquer variacao de teste de interface para Protheus. NAO usar para testes
-  unitarios de backend/jobs (esses usam ConOut direto) -- TIR e exclusivo para
-  rotinas com interface visual (browse, cadastro, relatorio).
+  Gera scripts TESTCASE.py de teste automatizado TIR (TOTVS Interface Robot)
+  usando Python/unittest para rotinas Protheus WebApp com interface visual
+  (cadastros, browses, relatorios). Aciona para: teste TIR, teste e2e,
+  teste de interface, teste de regressao, testar rotina via browser.
+  Nao aplica a jobs, APIs REST ou processos batch sem UI — para esses use probat-testing.
 ---
 
 # TIR - TOTVS Interface Robot

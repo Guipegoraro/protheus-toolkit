@@ -1,13 +1,11 @@
 ---
 name: tlpp-classes
 description: >
-  Templates e regras para criacao de classes TLPP/ADVPL no Protheus.
-  Use esta skill SEMPRE que o usuario pedir para criar, revisar ou corrigir
-  classes em TLPP ou ADVPL, incluindo: REST API classes com anotacoes @Get/@Post,
-  classes de negocio (domain/business), workers/orchestrators, SmartView/TReports,
-  e qualquer codigo orientado a objetos no Protheus. Define templates obrigatorios,
-  regras de nomenclatura, declaracao de propriedades, construtores, heranca vs
-  composicao, e anti-patterns comuns.
+  Define templates e regras para criacao de classes TLPP/ADVPL no Protheus:
+  REST API (@Get/@Post), domain/business, workers/orchestrators, SmartView.
+  Nomenclatura, Private Data tipado, construtor New(), heranca vs composicao.
+  Aciona para: criar, revisar ou corrigir classes em TLPP ou ADVPL.
+  Nao cobre endpoints REST em detalhe — para isso use protheus-rest.
 ---
 
 

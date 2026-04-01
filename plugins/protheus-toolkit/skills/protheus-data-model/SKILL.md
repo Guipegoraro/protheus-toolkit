@@ -1,16 +1,12 @@
 ---
 name: protheus-data-model
 description: >
-  Padroes de acesso a dados no ERP Protheus (TOTVS) usando ADVPL/TLPP.
-  Use esta skill SEMPRE que o usuario pedir codigo ADVPL ou TLPP que envolva:
-  acesso a tabelas do Protheus, queries ao banco de dados, SELECT/consultas SQL,
-  dicionarios de dados (SX2, SX3, SX5, SIX), posicionamento de registros,
-  DbSelectArea, DbSeek, aliases, MpSysOpenQuery, GetNextAlias, workarea,
-  abertura de tabelas, filtros, indices, ou qualquer operacao de leitura/escrita
-  em tabelas do Protheus. Tambem use quando o usuario mencionar tabelas com
-  codigos como SA1, SA2, SC5, SD1, SE1, SF1, etc. ou perguntar sobre a
-  estrutura de dados do Protheus. Esta skill define o padrao OBRIGATORIO de
-  query (MpSysOpenQuery) e impede o uso de alternativas nao padronizadas.
+  Define padroes obrigatorios de acesso a dados no Protheus (ADVPL/TLPP):
+  MpSysOpenQuery para SELECTs, DbSelectArea/MsSeek para posicionamento,
+  RecLock/MsUnLock para gravacao, MsExecAuto para rotinas automaticas.
+  Aciona quando o codigo envolve tabelas Protheus (SA1, SC5, SD1, SE1, SF1...),
+  queries SQL, aliases, dicionario SX2/SX3/SX5 ou workareas.
+  Nao cobre BeginSQL/EndSQL legado — para isso use advpl-embedded-sql.
 ---
 
 # Protheus Data Model — Padroes Obrigatorios de Acesso a Dados

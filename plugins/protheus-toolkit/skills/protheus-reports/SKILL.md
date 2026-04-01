@@ -1,13 +1,10 @@
 ---
 name: protheus-reports
 description: >
-  Templates para relatorios no Protheus (ADVPL/TLPP).
-  Use esta skill SEMPRE que o usuario pedir para criar relatorios, exportacoes
-  Excel, documentos PDF, ou qualquer saida impressa no Protheus. Cobre TReport
-  (framework oficial TOTVS), FwPrinterXlsx (Excel), FWMSPrinter (PDF),
-  perguntas SX1 com Pergunte/AjustaSX1/ParamBox, barras de progresso,
-  e anti-patterns como uso de SetPrint classico em codigo novo.
-  Para exemplos completos, consulte [references/treport-examples.md](references/treport-examples.md).
+  Fornece templates de relatorios no Protheus (ADVPL/TLPP): TReport (padrao oficial),
+  FwPrinterXlsx (Excel), FWMSPrinter (PDF), perguntas SX1 com Pergunte/AjustaSX1/ParamBox.
+  Aciona para: criar relatorio, exportar Excel, gerar PDF, configurar perguntas SX1.
+  Nao usar SetPrint/@PSAY em codigo novo. Para PDF com layout pixel-perfect use fwmsprinter-pdf.
 ---
 
 

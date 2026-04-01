@@ -1,13 +1,11 @@
 ---
 name: protheus-mvc
 description: >
-  Padroes MVC do Protheus (FWFormModel/FWFormView) para ADVPL/TLPP.
-  Use esta skill SEMPRE que o usuario pedir para criar ou manter rotinas MVC,
-  cadastros CRUD, browses FWMBrowse, telas master-detail, monitores,
-  ou qualquer rotina que use MPFormModel, FWFormView, FWFormStruct,
-  ModelDef, ViewDef, MenuDef, ou FWMBrowse. Inclui templates para
-  cadastro simples (Model 1), master-detail (Model 2), multiplos grids
-  com abas (Model 3), e monitores/consultas virtuais (Model 4).
+  Define padroes MVC do Protheus com MPFormModel/FWFormView para ADVPL/TLPP.
+  Templates: cadastro simples (Model 1), master-detail (Model 2), multiplos grids
+  com abas (Model 3), monitor/consulta virtual (Model 4). ModelDef, ViewDef, MenuDef.
+  Aciona para: criar ou manter rotinas MVC, cadastros CRUD, browses FWMBrowse.
+  Nao cobre telas fora do MVC (TDialog, MsGetDados) — para essas use protheus-screens.
 ---
 
 

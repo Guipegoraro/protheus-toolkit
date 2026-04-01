@@ -1,14 +1,11 @@
 ---
 name: protheus-rest
 description: >
-  Guia para implementar e consumir APIs REST em ADVPL/TLPP no Protheus.
-  Use esta skill SEMPRE que o usuario pedir para criar endpoints REST,
-  consumir APIs externas, implementar autenticacao OAuth2/Bearer,
-  ou trabalhar com JSON no Protheus. Cobre servidor REST com TLPP
-  moderno (anotacoes @Get/@Post), WSRestful classico (manutencao),
-  cliente HTTP com FWRest, HTTPQuote, paginacao, retry com backoff,
-  parse de JSON com JsonObject, e anti-patterns como credenciais
-  hardcoded e HTTP sem TLS.
+  Implementa e consome APIs REST em ADVPL/TLPP no Protheus: servidor TLPP moderno
+  com anotacoes @Get/@Post, cliente HTTP FWRest, parse JSON com JsonObject,
+  autenticacao OAuth2/Bearer, paginacao, retry com backoff.
+  Aciona para: criar endpoints REST, consumir API externa, trabalhar com JSON.
+  Nao cobre estrutura de classes em detalhe — para isso use tlpp-classes.
 ---
 
 

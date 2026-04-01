@@ -1,15 +1,10 @@
 ---
 name: protheus-screens
 description: >
-  Templates de telas e browses ADVPL/TLPP para Protheus.
-  Use esta skill SEMPRE que o usuario pedir para criar telas, dialogs,
-  formularios, browses com checkbox (FWMarkBrowse), grids editaveis
-  (MsNewGetDados), browses customizados, telas com ParamBox,
-  EnchoiceBar, TDialog, MSDIALOG, TCBrowse, ou qualquer componente
-  visual de tela no Protheus que NAO seja MVC puro. Inclui templates
-  para dialog simples, grid editavel, FWMarkBrowse com selecao,
-  master-detail, e TCBrowse com array.
-  Para exemplos completos, consulte [references/browse-examples.md](references/browse-examples.md).
+  Fornece templates de telas e browses ADVPL/TLPP fora do padrao MVC: TDialog,
+  MSDIALOG, FWMarkBrowse, MsNewGetDados, TCBrowse, EnchoiceBar, ParamBox.
+  Aciona para: criar telas, dialogs, formularios, grids editaveis, browses com checkbox.
+  Nao cobre rotinas MVC (MPFormModel/FWFormView) — para essas use protheus-mvc.
 ---
 
 

@@ -1,14 +1,11 @@
 ---
 name: teste-de-mesa
 description: >
-  Agente de Teste de Mesa para ADVPL/TLPP — análise estática de execução simulada com rigor
-  de engenharia aeroespacial. Use este skill SEMPRE que o usuário pedir para analisar,
-  revisar, rastrear, simular, ou "testar de mesa" uma função ADVPL ou TLPP. Também ative
-  quando o usuário perguntar "o que essa função faz", "tem algum bug aqui", "o retorno está
-  certo", "rastreia essa função", "analisa essa rotina", "simula a execução" ou qualquer
-  variação. Aplica rastreamento linha a linha de variáveis, fluxo de controle, chamadas de
-  função, retornos, e identifica falhas silenciosas, condições não cobertas, e desvios
-  de lógica — tudo sem executar o código, como os engenheiros da NASA nos anos 60-70.
+  Executa teste de mesa em funcoes ADVPL/TLPP — rastreamento estatico linha a linha
+  de variaveis, fluxo de controle, retornos e efeitos colaterais sem executar o codigo.
+  Aciona para: "teste de mesa", "o que essa funcao faz", "tem bug aqui",
+  "rastreia essa funcao", "simula a execucao", analise de logica.
+  Nao substitui code-review (que foca em padroes e boas praticas, nao execucao simulada).
 ---
 
 # Teste de Mesa — ADVPL/TLPP

@@ -1,13 +1,11 @@
 ---
 name: advpl-tlpp-language
 description: >
-  Funcoes nativas da linguagem ADVPL/TLPP e xBase.
-  Use esta skill SEMPRE que o usuario pedir codigo ADVPL ou TLPP que envolva:
-  manipulacao de strings, arrays, conversoes de tipo, funcoes de data/hora,
-  funcoes matematicas, manipulacao de arquivos, blocos de codigo,
-  ou qualquer funcao nativa da linguagem (nao do framework Protheus).
-  Inclui AllTrim, SubStr, AAdd, AScan, Val, Str, IIf, Empty, Date, Type,
-  ValType, PadR, StrZero, Round, e todas as demais funcoes da linguagem base.
+  Referencia de funcoes nativas da linguagem ADVPL/TLPP e xBase: strings (AllTrim,
+  SubStr, StrTran), arrays (AAdd, AScan), conversao de tipos (Val, Str, DToS),
+  data/hora, matematica (Round, NoRound), arquivos, blocos de codigo.
+  Aciona quando o codigo envolve funcoes da linguagem base, nao do framework Protheus.
+  Nao cobre acesso a dados (MpSysOpenQuery, DbSeek) — para isso use protheus-data-model.
 ---
 
 # ADVPL/TLPP — Referencia de Funcoes da Linguagem

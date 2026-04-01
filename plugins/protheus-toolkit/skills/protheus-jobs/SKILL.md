@@ -1,13 +1,12 @@
 ---
 name: protheus-jobs
 description: >
-  Padroes para criacao de Jobs e processos agendados no Protheus (ADVPL/TLPP).
-  Use esta skill SEMPRE que o usuario pedir para criar, corrigir ou revisar Jobs,
-  Schedules, processos batch, rotinas sem interface, processos agendados,
-  ou qualquer funcao que roda via Scheduler do Protheus. Inclui arquitetura
-  obrigatoria de 3 camadas (Entry+Lock+Worker), controle de concorrencia com
-  LockByName, log estruturado com FwLogMsg, multi-thread com FWIPCWait,
-  e anti-patterns criticos como credenciais hardcoded e RecLock sem verificacao.
+  Define padroes para Jobs e processos agendados no Protheus (ADVPL/TLPP):
+  arquitetura 3 camadas (Entry+Lock+Worker), LockByName, FwLogMsg,
+  FWIPCWait multi-thread, anti-patterns de seguranca.
+  Aciona para: criar Job, Schedule, processo batch, rotina sem interface,
+  processo agendado via Scheduler.
+  Nao cobre rotinas com interface visual — para essas use protheus-screens ou protheus-mvc.
 ---
 
 
