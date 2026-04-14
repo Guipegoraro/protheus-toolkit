@@ -6,11 +6,11 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/check-ascii.sh"
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/check-ascii.sh\""
           },
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/post-edit-validate.sh"
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/post-edit-validate.sh\""
           }
         ]
       }
